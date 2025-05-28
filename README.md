@@ -65,6 +65,7 @@ pnpm build
 -   Path editing?
 -   Configurable shortcuts?
 -   Use axono utils from owlbear-utils
+-           "noImplicitOverride": true,
 
 ## License
 
