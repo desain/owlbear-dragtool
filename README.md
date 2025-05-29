@@ -66,6 +66,7 @@ pnpm build
 -   Configurable shortcuts?
 -   Use axono utils from owlbear-utils
 -           "noImplicitOverride": true,
+- mkcert like template
 
 ## License
 
